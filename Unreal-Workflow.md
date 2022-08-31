@@ -2,13 +2,11 @@
 
 Unreal Engine loads its asset archives (PAK files) from `<Game>/Content/Paks` directory. Localization is usualy done via [`TextLocalizationResource`](https://github.com/EpicGames/UnrealEngine/blob/release/Engine/Source/Runtime/Core/Private/Internationalization/TextLocalizationResource.cpp) assets that are being stored in files with `.locres` suffix.
 
-PAK files are loaded in alphabetical order. Individual assets are identified by their mount path. When a new archive is added to the game its assets overwrite assets from previously loaded archives.
-
-This means that you can easily create a new archive named like `zzLanguage.pak` with localizatioon assets (locres, fonts, ...). This additional archive needs to be encrypted with the default encryption key if the game uses asset encryption.
+PAK files are loaded in alphabetical order. Individual assets are identified by their mount path. When a new archive is added to the game its assets overwrite assets from previously loaded archives. This means that you can easily create a new archive named like `zzLanguage.pak` with localizatioon assets (locres, fonts, ...). This additional archive needs to be encrypted with the default encryption key if the game uses asset encryption.
 
 ## Creating PAK
 
-PAK files are created with `UnrealPak.exe` tool. This tool is part of Unreal Engine distribution. Be aware that the tool resolves all path relative to its location so all project paths have to be absolute.
+PAK files are created with `UnrealPak.exe` tool. This tool is part of Unreal Engine distribution. Be aware that the tool resolves all paths relative to its location so all project paths have to be absolute.
 
 When creating PAK file, you need to provide the following:
 
