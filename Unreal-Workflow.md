@@ -4,6 +4,9 @@ Unreal Engine loads its asset archives (PAK files) from `<Game>/Content/Paks` di
 
 PAK files are loaded in alphabetical order. Individual assets are identified by their mount path. When a new archive is added to the game its assets overwrite assets from previously loaded archives. This means that you can easily create a new archive named like `zzLanguage.pak` with localizatioon assets (locres, fonts, ...). This additional archive needs to be encrypted with the default encryption key if the game uses asset encryption.
 
+If you need to overwrite assets from a patch archive (archives named `name_[number]_P.pak`), you have to add the patch extension as well (e.g. `zzLanguage_0_P.pak`) as those files are loaded after the main files.
+
+
 ## Creating PAK
 
 PAK files are created with `UnrealPak.exe` tool. This tool is part of Unreal Engine distribution. Be aware that the tool resolves all paths relative to its location so all project paths have to be absolute.
