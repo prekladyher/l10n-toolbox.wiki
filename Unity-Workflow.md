@@ -1,4 +1,4 @@
 ## Useful Links
 
-* https://github.com/SeriousCache/UABE/releases
+* https://github.com/nesrak1/UABEA/releases
 
